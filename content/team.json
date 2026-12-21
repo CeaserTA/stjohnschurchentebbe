@@ -1,142 +1,30 @@
 [
-  {
-    "name": "Rev. Canon James Rocky Ssendegeya",
-    "role": "Vicar",
-    "image": "/images/team/vicar.jpeg"
-  },
-  {
-    "name": "Mub. Ian Mutambi",
-    "role": "Lay Leader",
-    "image": "/images/team/ian-mutambi.jpeg"
-  },
-  {
-    "name": "Mrs. Olive Muhanguzi",
-    "role": "Head of Laity",
-    "image": "/images/team/olive-muhanguzi.jpeg"
-  },
-  {
-    "name": "Mrs. Monica Bazira",
-    "role": "Ass. Head of Laity",
-    "image": "/images/team/monica-bazira.jpg"
-  },
-  {
-    "name": "Mr. David Kasasa",
-    "role": "Secretary to the Parish Council",
-    "image": "/images/team/david-kasasa.jpg"
-  },
-  {
-    "name": "Mr. Zizinga",
-    "role": "Chief Warden",
-    "image": "/images/team/zizinga.jpg"
-  },
-  {
-    "name": "Mr. Matua Samson",
-    "role": "Communication & Publicity",
-    "image": "/images/team/matua-samson.jpg"
-  },
-  {
-    "name": "Mrs. Esther Nekambi",
-    "role": "Mission & Evangelism",
-    "image": "/images/team/esther-nekambi.jpg"
-  },
-  {
-    "name": "Dr. Alex Opio",
-    "role": "Health Department",
-    "image": "/images/team/alex-opio.jpg"
-  },
-  {
-    "name": "Lt. Col. Emmanuel Mwesigye",
-    "role": "Protocol & Security",
-    "image": "/images/team/emmanuel-mwesigye.jpg"
-  },
-  {
-    "name": "Eng. Curthbert Muhanguzi",
-    "role": "Estates & Planning",
-    "image": "/images/team/curthbert-muhanguzi.jpg"
-  },
-  {
-    "name": "Eng. Herbert Ngobi",
-    "role": "Transport & Logistics",
-    "image": "/images/team/herbert-ngobi.jpg"
-  },
-  {
-    "name": "Mrs. Evelyn Ngobi",
-    "role": "Treasury & Finance",
-    "image": "/images/team/evelyn-ngobi.jpg"
-  },
-  {
-    "name": "Mrs. Gladys Nsubuga",
-    "role": "Sunday School",
-    "image": "/images/team/gladys-nsubuga.jpg"
-  },
-  {
-    "name": "Mr. Nathan Ouma",
-    "role": "Fathers' Union",
-    "image": "/images/team/nathan-ouma.jpg"
-  },
-  {
-    "name": "Mrs. Judith Musasizi",
-    "role": "Mothers' Union",
-    "image": "/images/team/judith-musasizi.jpg"
-  },
-  {
-    "name": "Ms. Joseline Kisembo",
-    "role": "Christian Women Fellowship",
-    "image": "/images/team/joseline-kisembo.jpg"
-  },
-  {
-    "name": "Mr. Daniel Oguti",
-    "role": "Youth Ministry",
-    "image": "/images/team/daniel-oguti.jpg"
-  },
-  {
-    "name": "Mr. Eloku Nelson",
-    "role": "Sons of the King",
-    "image": "/images/team/eloku-nelson.jpg"
-  },
-  {
-    "name": "Ms. Cindy Mutoni",
-    "role": "Daughters of the King",
-    "image": "/images/team/cindy-mutoni.jpg"
-  },
-  {
-    "name": "Ms. Elizabeth Birungi",
-    "role": "Good Samaritan Ministry",
-    "image": "/images/team/elizabeth-birungi.jpg"
-  },
-  {
-    "name": "Mrs. Rhoda Bazira",
-    "role": "Naomi Ministry",
-    "image": "/images/team/rhoda-bazira.jpg"
-  },
-  {
-    "name": "Mrs. Rodalia Omulo",
-    "role": "People with Disabilities",
-    "image": "/images/team/rodalia-omulo.jpg"
-  },
-  {
-    "name": "Mrs. Rhoda Tumusiime",
-    "role": "Seniors Ministry",
-    "image": "/images/team/rhoda-tumusiime.jpg"
-  },
-  {
-    "name": "Mrs. Justine Muhumuza",
-    "role": "Education",
-    "image": "/images/team/justine-muhumuza.jpg"
-  },
-  {
-    "name": "Dr. James Musinguzi, Phd",
-    "role": "Legendary Advisor",
-    "image": "/images/team/james-musinguzi.jpg"
-  },
-  {
-    "name": "Mrs. Caroline Zizinga",
-    "role": "Vicar's Special Nominee 1",
-    "image": "/images/team/caroline-zizinga.jpg"
-  },
-  {
-    "name": "Mr. Steven Arinaitwe",
-    "role": "Vicar's Special Nominee 2",
-    "image": "/images/team/steven-arinaitwe.jpg"
-  }
+  { "name": "Rev. Canon James Rocky Ssendegeya", "role": "Vicar", "image": "/images/team/vicar.jpeg" },
+  { "name": "Mub. Ian Mutambi", "role": "Lay Leader", "image": "/images/team/ian-mutambi.jpeg" },
+  { "name": "Mrs. Olive Muhanguzi", "role": "Head of Laity", "image": "/images/team/olive-muhanguzi.jpeg" },
+  { "name": "Mrs. Monica Bazira", "role": "Ass. Head of Laity", "image": null },
+  { "name": "Mr. David Kasasa", "role": "Secretary to the Parish Council", "image": null },
+  { "name": "Mr. Zizinga", "role": "Chief Warden", "image": null },
+  { "name": "Mr. Matua Samson", "role": "Communication & Publicity", "image": null },
+  { "name": "Mrs. Esther Nekambi", "role": "Mission & Evangelism", "image": null },
+  { "name": "Dr. Alex Opio", "role": "Health Department", "image": null },
+  { "name": "Lt. Col. Emmanuel Mwesigye", "role": "Protocol & Security", "image": null },
+  { "name": "Eng. Curthbert Muhanguzi", "role": "Estates & Planning", "image": null },
+  { "name": "Eng. Herbert Ngobi", "role": "Transport & Logistics", "image": null },
+  { "name": "Mrs. Evelyn Ngobi", "role": "Treasury & Finance", "image": null },
+  { "name": "Mrs. Gladys Nsubuga", "role": "Sunday School", "image": null },
+  { "name": "Mr. Nathan Ouma", "role": "Fathers' Union", "image": null },
+  { "name": "Mrs. Judith Musasizi", "role": "Mothers' Union", "image": null },
+  { "name": "Ms. Joseline Kisembo", "role": "Christian Women Fellowship", "image": null },
+  { "name": "Mr. Daniel Oguti", "role": "Youth Ministry", "image": null },
+  { "name": "Mr. Eloku Nelson", "role": "Sons of the King", "image": null },
+  { "name": "Ms. Cindy Mutoni", "role": "Daughters of the King", "image": null },
+  { "name": "Ms. Elizabeth Birungi", "role": "Good Samaritan Ministry", "image": null },
+  { "name": "Mrs. Rhoda Bazira", "role": "Naomi Ministry", "image": null },
+  { "name": "Mrs. Rodalia Omulo", "role": "People with Disabilities", "image": null },
+  { "name": "Mrs. Rhoda Tumusiime", "role": "Seniors Ministry", "image": null },
+  { "name": "Mrs. Justine Muhumuza", "role": "Education", "image": null },
+  { "name": "Dr. James Musinguzi, Phd", "role": "Legendary Advisor", "image": null },
+  { "name": "Mrs. Caroline Zizinga", "role": "Vicar's Special Nominee 1", "image": null },
+  { "name": "Mr. Steven Arinaitwe", "role": "Vicar's Special Nominee 2", "image": null }
 ]

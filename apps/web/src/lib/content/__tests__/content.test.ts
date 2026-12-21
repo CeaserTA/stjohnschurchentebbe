@@ -118,7 +118,7 @@ describe("content data layer (JSON source)", () => {
     expect(past).toHaveLength(2);
     expect(sacraments).toHaveLength(4);
     expect(team).toHaveLength(28);
-    expect(team.every((m) => Boolean(m.image))).toBe(true);
+    expect(team.filter((m) => Boolean(m.image))).toHaveLength(3);
     expect(faqs).toHaveLength(6);
     expect(giving.mobileMoney).toHaveLength(3);
     expect(giving.bankAccounts).toHaveLength(3);
