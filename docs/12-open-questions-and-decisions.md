@@ -45,6 +45,7 @@ Agents: if a task touches an open question, use the **default** and mark `TODO(T
 | D-10 | 21 Dec 2026 | New site structure: Visit, Worship, Get Involved, About, News + Register and Give | ✅ Agreed (project owner) | See `03` §5.0 |
 | D-09 | 21 Dec 2026 | Registration fields are those of the old system's form; its cells replace zones | ✅ Agreed (project owner) | See `04` MEM-1 |
 | D-08 | – | Stable short URLs (`/join`, `/give`, `/e/{slug}`) for QR codes | ⏳ Proposed | `08` |
+| D-11 | 21 Dec 2026 | Interactive Google Map loads automatically on page load (no click-to-load button); album pages use a Masonry gallery layout | ✅ Agreed (project owner) | Overrides `04` WEB-12 click-to-load map note |
 
 ## C. Change log (docs)
 

@@ -119,8 +119,8 @@ export default async function PrivacyPage() {
             canonical or financial records must be retained by law. This website uses
             only essential browser storage (such as keeping your registration form
             progress in your browser tab until you submit) and does not run third-party
-            advertising trackers. Embedded maps and videos load only when you choose to
-            open them.
+            advertising trackers. Embedded sermon videos load only when you choose to
+            play them, and our location map uses an embedded Google Map.
           </p>
         </section>
 

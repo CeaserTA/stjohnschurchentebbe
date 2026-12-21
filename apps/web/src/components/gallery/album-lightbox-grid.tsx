@@ -53,46 +53,38 @@ export function AlbumLightboxGrid({ albumTitle, photos }: AlbumLightboxGridProps
 
   const activePhoto = activeIndex !== null ? photos[activeIndex] : null;
 
-  const useTwoColumnGrid = photos.length <= 4;
+  const useTwoColumns = photos.length <= 4;
 
   return (
     <>
       <div
-        className={`grid grid-cols-1 gap-4 sm:grid-cols-2 ${
-          useTwoColumnGrid ? "" : "lg:grid-cols-3"
+        className={`columns-1 gap-4 sm:columns-2 ${
+          useTwoColumns ? "" : "lg:columns-3"
         }`}
       >
-        {photos.map((photo, index) => {
-          const isFeature = index === 0 && photos.length >= 6;
-          return (
-            <button
-              key={photo.id}
-              type="button"
-              onClick={() => setActiveIndex(index)}
-              aria-label={`View photo ${index + 1} of ${total}: ${photo.alt}`}
-              className={`group relative overflow-hidden rounded-md border border-border bg-surface text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 cursor-pointer ${
-                isFeature
-                  ? "aspect-[4/3] sm:col-span-2 lg:col-span-2 lg:row-span-2 lg:aspect-auto lg:min-h-[420px]"
-                  : "aspect-[4/3]"
-              }`}
-            >
-              <Image
-                src={photo.src}
-                alt={photo.alt}
-                fill
-                loading={index < 3 ? "eager" : "lazy"}
-                sizes={
-                  isFeature
-                    ? "(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 66vw"
-                    : useTwoColumnGrid
-                      ? "(max-width: 640px) 100vw, 50vw"
-                      : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                }
-                className="object-cover object-top"
-              />
-            </button>
-          );
-        })}
+        {photos.map((photo, index) => (
+          <button
+            key={photo.id}
+            type="button"
+            onClick={() => setActiveIndex(index)}
+            aria-label={`View photo ${index + 1} of ${total}: ${photo.alt}`}
+            className="mb-4 block w-full break-inside-avoid overflow-hidden rounded-md border border-border bg-surface text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 cursor-pointer"
+          >
+            <Image
+              src={photo.src}
+              alt={photo.alt}
+              width={photo.width ?? 1080}
+              height={photo.height ?? 720}
+              loading={index < 3 ? "eager" : "lazy"}
+              sizes={
+                useTwoColumns
+                  ? "(max-width: 640px) 100vw, 50vw"
+                  : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              }
+              className="block h-auto w-full"
+            />
+          </button>
+        ))}
       </div>
 
       <Dialog
@@ -115,8 +107,8 @@ export function AlbumLightboxGrid({ albumTitle, photos }: AlbumLightboxGridProps
                 <Image
                   src={activePhoto.src}
                   alt={activePhoto.alt}
-                  width={1280}
-                  height={960}
+                  width={activePhoto.width ?? 1080}
+                  height={activePhoto.height ?? 720}
                   sizes="(max-width: 768px) 92vw, 840px"
                   className="max-h-[65vh] w-auto object-contain"
                 />

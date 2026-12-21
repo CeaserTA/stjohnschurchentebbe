@@ -243,6 +243,8 @@ export const GalleryPhotoSchema = z.object({
   src: z.string().startsWith("/"),
   alt: z.string().min(1),
   caption: z.string().nullable().optional(),
+  width: z.number().int().positive().optional(),
+  height: z.number().int().positive().optional(),
 });
 export type GalleryPhoto = z.infer<typeof GalleryPhotoSchema>;
 
