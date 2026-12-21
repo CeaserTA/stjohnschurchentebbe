@@ -1,1 +1,152 @@
-[]
+[
+  {
+    "slug": "parish-life",
+    "title": "Sunday Worship and Parish Life",
+    "dateLabel": "Parish archive",
+    "description": "Photographs from Sunday worship, choir ministry, and fellowship across St. John's Parish Church, Entebbe.",
+    "coverImage": "/images/gallery/parish-life/02.jpeg",
+    "coverAlt": "Choir and clergy leading joyful worship inside St. John's Parish Church sanctuary",
+    "photos": [
+      {
+        "id": "pl-01",
+        "src": "/images/gallery/parish-life/01.jpeg",
+        "alt": "Members of the congregation gathered for Sunday worship at St. John's Parish Church, Entebbe",
+        "caption": "Sunday worship"
+      },
+      {
+        "id": "pl-02",
+        "src": "/images/gallery/parish-life/02.jpeg",
+        "alt": "Choir and clergy leading praise inside the St. John's sanctuary",
+        "caption": "Inside our church"
+      },
+      {
+        "id": "pl-03",
+        "src": "/images/gallery/parish-life/03.jpeg",
+        "alt": "Choir members and parishioners singing in worship during a Sunday service",
+        "caption": "Worship and praise"
+      },
+      {
+        "id": "pl-04",
+        "src": "/images/gallery/parish-life/04.jpeg",
+        "alt": "Clergy and parishioners gathered together outside St. John's Parish Church",
+        "caption": "St. John's Parish Church fellowship"
+      }
+    ]
+  },
+  {
+    "slug": "western-cultural-sunday-2025",
+    "title": "Western Cultural Sunday 2025",
+    "dateLabel": "2025",
+    "description": "Thanksgiving worship, traditional attire, and parish fellowship from Western Region Cultural Sunday.",
+    "coverImage": "/images/gallery/western-cultural-sunday-2025/05.jpeg",
+    "coverAlt": "Parishioners dressed in traditional attire at Western Cultural Sunday 2025",
+    "photos": [
+      {
+        "id": "wcs-01",
+        "src": "/images/gallery/western-cultural-sunday-2025/01.jpeg",
+        "alt": "Parishioner addressing the congregation inside the sanctuary during Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-02",
+        "src": "/images/gallery/western-cultural-sunday-2025/02.jpeg",
+        "alt": "Congregation worshipping together during Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-03",
+        "src": "/images/gallery/western-cultural-sunday-2025/03.jpeg",
+        "alt": "Choir and congregation celebrating during Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-04",
+        "src": "/images/gallery/western-cultural-sunday-2025/04.jpeg",
+        "alt": "Parishioners celebrating Thanksgiving during Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-05",
+        "src": "/images/gallery/western-cultural-sunday-2025/05.jpeg",
+        "alt": "Couple in traditional attire outside the church on Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-06",
+        "src": "/images/gallery/western-cultural-sunday-2025/06.jpeg",
+        "alt": "Parishioners sharing fellowship on Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-07",
+        "src": "/images/gallery/western-cultural-sunday-2025/07.jpeg",
+        "alt": "Members of the parish gathered after the Western Cultural Sunday 2025 service",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-08",
+        "src": "/images/gallery/western-cultural-sunday-2025/08.jpeg",
+        "alt": "Parish fellowship during Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-09",
+        "src": "/images/gallery/western-cultural-sunday-2025/09.jpeg",
+        "alt": "Congregation members celebrating on Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-10",
+        "src": "/images/gallery/western-cultural-sunday-2025/10.jpeg",
+        "alt": "Worship and thanksgiving during Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-11",
+        "src": "/images/gallery/western-cultural-sunday-2025/11.jpeg",
+        "alt": "Parishioners gathered for Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      },
+      {
+        "id": "wcs-12",
+        "src": "/images/gallery/western-cultural-sunday-2025/12.jpeg",
+        "alt": "Community gathering after Western Cultural Sunday 2025",
+        "caption": "Western Cultural Sunday 2025"
+      }
+    ]
+  },
+  {
+    "slug": "overnight-prayer",
+    "title": "Overnight Prayer",
+    "dateLabel": "Parish archive",
+    "description": "Evening and overnight intercession and praise gatherings from our parish gallery.",
+    "coverImage": "/images/gallery/overnight-prayer/01.jpg",
+    "coverAlt": "Worshippers praying during an Overnight Prayer gathering",
+    "photos": [
+      {
+        "id": "op-01",
+        "src": "/images/gallery/overnight-prayer/01.jpg",
+        "alt": "Worshippers lifted in prayer during Overnight Prayer",
+        "caption": "Overnight Prayer"
+      },
+      {
+        "id": "op-02",
+        "src": "/images/gallery/overnight-prayer/02.jpg",
+        "alt": "Congregation praying together during Overnight Prayer",
+        "caption": "Overnight Prayer"
+      },
+      {
+        "id": "op-03",
+        "src": "/images/gallery/overnight-prayer/03.jpg",
+        "alt": "Moments of intercession during Overnight Prayer",
+        "caption": "Overnight Prayer"
+      },
+      {
+        "id": "op-04",
+        "src": "/images/gallery/overnight-prayer/04.jpg",
+        "alt": "Praise and prayer during Overnight Prayer",
+        "caption": "Overnight Prayer"
+      }
+    ]
+  }
+]
