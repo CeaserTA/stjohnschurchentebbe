@@ -1,0 +1,17 @@
+{
+  "name": "@stjohns/api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NestJS 12 REST API (placeholder stub — implemented in Phase 2)",
+  "scripts": {
+    "dev": "echo \"@stjohns/api is a Phase 2 stub\"",
+    "build": "tsc --noEmit",
+    "lint": "echo \"No lint issues in @stjohns/api stub\"",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"No tests yet in @stjohns/api stub\""
+  },
+  "devDependencies": {
+    "@stjohns/config": "workspace:*",
+    "typescript": "^5.9.0"
+  }
+}

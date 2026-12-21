@@ -1,0 +1,9 @@
+{
+  "extends": "@stjohns/config/tsconfig/react-library.json",
+  "compilerOptions": {
+    "paths": {
+      "@stjohns/ui/*": ["./src/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

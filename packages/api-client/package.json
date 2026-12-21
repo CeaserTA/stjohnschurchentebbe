@@ -1,0 +1,16 @@
+{
+  "name": "@stjohns/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generated OpenAPI client (placeholder stub — generated in Phase 2)",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "lint": "echo \"No lint issues in @stjohns/api-client stub\"",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"No tests yet in @stjohns/api-client stub\""
+  },
+  "devDependencies": {
+    "@stjohns/config": "workspace:*",
+    "typescript": "^5.9.0"
+  }
+}

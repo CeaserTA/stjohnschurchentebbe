@@ -1,0 +1,17 @@
+{
+  "name": "@stjohns/admin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vite + React Admin Dashboard (placeholder stub — implemented in Phase 3)",
+  "scripts": {
+    "dev": "echo \"@stjohns/admin is a Phase 3 stub\"",
+    "build": "tsc --noEmit",
+    "lint": "echo \"No lint issues in @stjohns/admin stub\"",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"No tests yet in @stjohns/admin stub\""
+  },
+  "devDependencies": {
+    "@stjohns/config": "workspace:*",
+    "typescript": "^5.9.0"
+  }
+}
