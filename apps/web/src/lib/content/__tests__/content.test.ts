@@ -3,8 +3,11 @@ import {
   getAboutContent,
   getAnnouncements,
   getCellGroups,
+  getEventBySlug,
   getEvents,
   getFaqs,
+  getGalleryAlbumBySlug,
+  getGalleryAlbums,
   getGivingAccounts,
   getLatestSermons,
   getMinistries,
@@ -133,5 +136,14 @@ describe("content data layer (JSON source)", () => {
     expect(giving.bankAccounts).toHaveLength(3);
     expect(cells.map((c) => c.name)).toEqual(["North", "East", "South", "West"]);
     expect(redirects.length).toBeGreaterThanOrEqual(3);
+
+    const [albums, parishLife, pastEvent] = await Promise.all([
+      getGalleryAlbums(),
+      getGalleryAlbumBySlug("parish-life"),
+      getEventBySlug("western-region-cultural-thanksgiving-sunday"),
+    ]);
+    expect(albums).toHaveLength(3);
+    expect(parishLife?.photos).toHaveLength(4);
+    expect(pastEvent?.status).toBe("past");
   });
 });

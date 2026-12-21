@@ -40,3 +40,18 @@ export { Skeleton } from "./components/skeleton";
 export { Alert, AlertTitle, AlertDescription, type AlertProps } from "./components/alert";
 export { Toaster } from "./components/sonner";
 export { Empty, EmptyTitle, EmptyDescription } from "./components/empty";
+export {
+  Dialog,
+  DialogTrigger,
+  DialogPortal,
+  DialogClose,
+  DialogOverlay,
+  DialogContent,
+  DialogHeader,
+  DialogFooter,
+  DialogTitle,
+  DialogDescription,
+} from "./components/dialog";
+export { Textarea } from "./components/textarea";
+export { Checkbox } from "./components/checkbox";
+export { Progress } from "./components/progress";

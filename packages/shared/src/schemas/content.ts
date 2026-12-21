@@ -237,3 +237,22 @@ export const ParishServiceSchema = z.object({
   contactHref: z.string().startsWith("/"),
 });
 export type ParishService = z.infer<typeof ParishServiceSchema>;
+
+export const GalleryPhotoSchema = z.object({
+  id: z.string().min(1),
+  src: z.string().startsWith("/"),
+  alt: z.string().min(1),
+  caption: z.string().nullable().optional(),
+});
+export type GalleryPhoto = z.infer<typeof GalleryPhotoSchema>;
+
+export const GalleryAlbumSchema = z.object({
+  slug: z.string().min(1),
+  title: z.string().min(1),
+  dateLabel: z.string().min(1),
+  description: z.string().min(1),
+  coverImage: z.string().startsWith("/"),
+  coverAlt: z.string().min(1),
+  photos: z.array(GalleryPhotoSchema).min(1),
+});
+export type GalleryAlbum = z.infer<typeof GalleryAlbumSchema>;

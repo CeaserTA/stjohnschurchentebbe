@@ -7,6 +7,7 @@ import {
   BlogPostSchema,
   CellGroupSchema,
   FaqSchema,
+  GalleryAlbumSchema,
   GivingAccountsSchema,
   MinistrySchema,
   ParishEventSchema,
@@ -22,6 +23,7 @@ import {
   type BlogPost,
   type CellGroup,
   type Faq,
+  type GalleryAlbum,
   type GivingAccounts,
   type Ministry,
   type MinistryCategory,
@@ -244,6 +246,25 @@ export async function getEvents(status?: "upcoming" | "past"): Promise<ParishEve
 export async function getUpcomingEvents(limit = 3): Promise<ParishEvent[]> {
   const upcoming = await getEvents("upcoming");
   return upcoming.slice(0, limit);
+}
+
+export async function getEventBySlug(slug: string): Promise<ParishEvent | null> {
+  const all = await getEvents();
+  return all.find((item) => item.slug === slug) ?? null;
+}
+
+export async function getGalleryAlbums(): Promise<GalleryAlbum[]> {
+  return loadJson(
+    "gallery.json",
+    z.array(GalleryAlbumSchema),
+    "gallery",
+    ["gallery"],
+  );
+}
+
+export async function getGalleryAlbumBySlug(slug: string): Promise<GalleryAlbum | null> {
+  const all = await getGalleryAlbums();
+  return all.find((item) => item.slug === slug) ?? null;
 }
 
 export async function getGivingAccounts(): Promise<GivingAccounts> {
