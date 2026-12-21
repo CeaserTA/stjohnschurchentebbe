@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
         destination: "/about-us",
         permanent: true,
       },
+      {
+        source: "/give",
+        destination: "/giving",
+        permanent: false,
+      },
     ];
   },
 };
