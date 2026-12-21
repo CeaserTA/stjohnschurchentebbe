@@ -1,0 +1,32 @@
+[
+  { "slug": "vicar", "name": "Vicar", "category": "LEADERSHIP", "joinable": false, "tagline": "Overall Leadership & Pastoral Oversight" },
+  { "slug": "lay-reader", "name": "Lay Reader", "category": "LEADERSHIP", "joinable": false, "tagline": "Preaching, Teaching & Administrative Support" },
+  { "slug": "head-of-laity", "name": "Head of Laity", "category": "LEADERSHIP", "joinable": false, "tagline": "Parish Representation & Laity Coordination" },
+  { "slug": "chief-warden", "name": "Chief Warden", "category": "LEADERSHIP", "joinable": false, "tagline": "Facilities, Operations & Security" },
+  { "slug": "secretary-to-the-parish-council", "name": "Secretary to the Parish Council", "category": "LEADERSHIP", "joinable": false, "tagline": "Records, Communication & Governance" },
+  { "slug": "representative-to-the-archdeaconry", "name": "Representative to the Archdeaconry", "category": "LEADERSHIP", "joinable": false, "tagline": "Liaison & Diocesan Obligations" },
+  { "slug": "treasury-finance", "name": "Treasury & Finance", "category": "LEADERSHIP", "joinable": false, "tagline": "Accountability, Systems & Stewardship" },
+
+  { "slug": "communication-publicity", "name": "Communication & Publicity", "category": "DEPARTMENT", "joinable": false, "tagline": "Branding, Media & Digital Presence" },
+  { "slug": "mission-evangelism", "name": "Mission & Evangelism", "category": "DEPARTMENT", "joinable": false, "tagline": "Outreach, Discipleship & Community Transformation" },
+  { "slug": "health-department", "name": "Health Department", "category": "DEPARTMENT", "joinable": false, "tagline": "Promoting a Healthy Congregation & Environment" },
+  { "slug": "protocol-security", "name": "Protocol & Security", "category": "DEPARTMENT", "joinable": false, "tagline": "Hospitality, Safety & Crowd Management" },
+  { "slug": "estates-planning", "name": "Estates & Planning", "category": "DEPARTMENT", "joinable": false, "tagline": "Property Management, Infrastructure & Development" },
+  { "slug": "building-construction", "name": "Building & Construction", "category": "DEPARTMENT", "joinable": false, "tagline": "Completing and Securing Church Infrastructure" },
+  { "slug": "transport-logistics", "name": "Transport & Logistics", "category": "DEPARTMENT", "joinable": false, "tagline": "Coordinating Transport & Logistics for Parish Programs and Events" },
+  { "slug": "education", "name": "Education", "category": "DEPARTMENT", "joinable": false, "tagline": "Parish School Development & Academic Excellence" },
+
+  { "slug": "sunday-school", "name": "Sunday School", "category": "FELLOWSHIP", "joinable": true, "tagline": "Children's Christian Education & Discipleship" },
+  { "slug": "fathers-union-fu", "name": "Fathers' Union (FU)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Faith, Family, and Men's Ministry" },
+  { "slug": "mothers-union-mu", "name": "Mothers' Union (MU)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Faith, Family & Women's Ministry" },
+  { "slug": "christian-women-fellowship-cwf", "name": "Christian Women Fellowship (CWF)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Women's Spiritual Growth & Community" },
+  { "slug": "christian-men-fellowship-cmf", "name": "Christian Men Fellowship (CMF)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Men's Spiritual Growth & Community" },
+  { "slug": "youth-ministry", "name": "Youth Ministry", "category": "FELLOWSHIP", "joinable": true, "tagline": "Engaging and Equipping the Next Generation" },
+  { "slug": "sons-of-the-king-sok", "name": "Sons of the King (SOK)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Men's Youth Fellowship" },
+  { "slug": "daughters-of-the-king-dok", "name": "Daughters of the King (DOK)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Women's Youth Fellowship" },
+  { "slug": "seniors-ministry", "name": "Seniors Ministry", "category": "FELLOWSHIP", "joinable": true, "tagline": "Honouring, Supporting & Engaging the Elderly" },
+  { "slug": "choir", "name": "Choir", "category": "FELLOWSHIP", "joinable": true, "tagline": "Music Ministry & Worship Leadership", "image": "/images/ministries/choir.jpeg" },
+  { "slug": "good-samaritan-ministry", "name": "Good Samaritan Ministry", "category": "FELLOWSHIP", "joinable": true, "tagline": "Welfare, Compassion & Social Support" },
+  { "slug": "naomi-ministry", "name": "Naomi Ministry", "category": "FELLOWSHIP", "joinable": true, "tagline": "Supporting Widows and Their Families" },
+  { "slug": "people-with-disabilities-pwd", "name": "People with Disabilities (PWD)", "category": "FELLOWSHIP", "joinable": true, "tagline": "Inclusion, Support & Advocacy" }
+]

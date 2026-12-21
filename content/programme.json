@@ -1,0 +1,101 @@
+{
+  "sundayServices": [
+    {
+      "id": "sun-1st",
+      "label": "1st service",
+      "startTime": "7:00 AM",
+      "endTime": "8:30 AM",
+      "sundaySchool": null,
+      "notes": null
+    },
+    {
+      "id": "sun-2nd",
+      "label": "2nd service",
+      "startTime": "9:00 AM",
+      "endTime": "10:30 AM",
+      "sundaySchool": "Sunday School 9:30 AM",
+      "notes": null
+    },
+    {
+      "id": "sun-3rd",
+      "label": "3rd service",
+      "startTime": "11:00 AM",
+      "endTime": "12:30 PM",
+      "sundaySchool": "Sunday School 11:30 AM",
+      "notes": null
+    },
+    {
+      "id": "sun-lugbara",
+      "label": "Lugbara service",
+      "startTime": "3:00 PM",
+      "endTime": "5:00 PM",
+      "sundaySchool": "Sunday School 3:30 PM",
+      "notes": "TBC(Q-17): Live site lists 3:30am; displayed as 3:30 PM pending Parish Office confirmation."
+    }
+  ],
+  "weeklySchedule": [
+    {
+      "id": "mon-fri-morning-glory",
+      "day": "Monday – Friday",
+      "title": "Morning Glory with Holy Communion",
+      "time": "7:00 AM – 7:45 AM",
+      "audience": "All Christians"
+    },
+    {
+      "id": "tue-intercession",
+      "day": "Tuesday",
+      "title": "Intercession",
+      "time": "10:00 AM",
+      "audience": "Intercessors"
+    },
+    {
+      "id": "wed-lunch-hour",
+      "day": "Wednesday",
+      "title": "Midweek Prayer & Fellowship (Online Lunch Hour Special)",
+      "time": "12:30 PM",
+      "audience": "Online"
+    },
+    {
+      "id": "wed-revival",
+      "day": "Wednesday",
+      "title": "Revival Fellowship",
+      "time": "5:30 PM",
+      "audience": "All believers"
+    },
+    {
+      "id": "thu-choir",
+      "day": "Thursday",
+      "title": "Joint Choir Practices",
+      "time": "5:30 PM",
+      "audience": "Choir members"
+    },
+    {
+      "id": "fri-healing",
+      "day": "Friday",
+      "title": "Healing and Deliverance Service",
+      "time": "6:00 PM",
+      "audience": "All Christians who desire to seek God"
+    },
+    {
+      "id": "sat-prayer-school",
+      "day": "Saturday",
+      "title": "Prayer School / Intercession",
+      "time": "9:00 AM",
+      "audience": "All believers"
+    },
+    {
+      "id": "sat-confirmation",
+      "day": "Saturday",
+      "title": "Confirmation Classes",
+      "time": "3:00 PM",
+      "audience": "Enrolled confirmation candidates"
+    },
+    {
+      "id": "sat-choir",
+      "day": "Saturday",
+      "title": "Choir Practices",
+      "time": "4:00 PM",
+      "audience": "Choir members"
+    }
+  ]
+}

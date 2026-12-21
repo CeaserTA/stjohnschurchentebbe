@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "baptism",
+    "type": "BAPTISM",
+    "name": "Holy Baptism",
+    "summary": "The sacrament through which believers are welcomed into the family of Christ and become members of His Church. We baptize both infants and adults according to the teachings and practices of the Anglican Church."
+  },
+  {
+    "slug": "confirmation",
+    "type": "CONFIRMATION",
+    "name": "Confirmation",
+    "summary": "Baptized believers publicly affirm their faith in Jesus Christ and commit themselves to a life of faithful discipleship. Classes meet every Saturday at 3:00 PM."
+  },
+  {
+    "slug": "holy-communion",
+    "type": "HOLY_COMMUNION",
+    "name": "Holy Communion",
+    "summary": "Also known as the Lord's Supper or the Eucharist, celebrated regularly as part of our worship services. We invite all baptized Christians who have prepared themselves through prayer, repentance, and faith."
+  },
+  {
+    "slug": "holy-matrimony",
+    "type": "MARRIAGE",
+    "name": "Holy Matrimony",
+    "summary": "A sacred covenant established by God, bringing together a man and a woman in lifelong love, faithfulness, and commitment, prepared through pre-marital counselling with our clergy."
+  }
+]

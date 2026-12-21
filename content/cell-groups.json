@@ -1,0 +1,6 @@
+[
+  { "id": "cell-north", "slug": "north", "name": "North" },
+  { "id": "cell-east", "slug": "east", "name": "East" },
+  { "id": "cell-south", "slug": "south", "name": "South" },
+  { "id": "cell-west", "slug": "west", "name": "West" }
+]

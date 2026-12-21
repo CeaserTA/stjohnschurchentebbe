@@ -1,0 +1,40 @@
+{
+  "churchName": "St. John's Parish Church, Entebbe",
+  "shortName": "St. John's",
+  "tagline": "Growing together in faith, worship and service to Christ.",
+  "fullTagline": "A warm and welcoming parish family in Entebbe, growing together in faith, worship, and service to Christ.",
+  "address": "Circular Road, Entebbe, Uganda",
+  "shortAddress": "Entebbe, Uganda",
+  "email": "info@stjohnschurchentebbe.com",
+  "phones": [
+    "+256755094626",
+    "+256772430588",
+    "+256772651715"
+  ],
+  "officeHours": "Monday to Saturday, 7:00 AM–8:00 PM",
+  "sundayHours": "Sunday: Open for services",
+  "mapUrl": "https://www.google.com/maps/place/St.+John%27s+Parish+Church,+Entebbe",
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255348.25206752698!2d32.181136786718746!3d0.05564759999999748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177d876ed5647117%3A0x9bc0a61551eca727!2sSt.%20John%27s%20Parish%20Church%2C%20Entebbe!5e0!3m2!1sen!2sug!4v1783052860389!5m2!1sen!2sug",
+  "youtubeChannelUrl": "https://www.youtube.com/@st.johnsparishentebbeofficial",
+  "socials": {
+    "youtube": "https://www.youtube.com/@st.johnsparishentebbeofficial"
+  },
+  "hero": {
+    "heading": "St. John's Parish Church, Entebbe",
+    "lead": "Growing together in faith, worship and service to Christ.",
+    "image": "/images/home/church-building.jpeg",
+    "imageAlt": "St. John's Parish Church building in Entebbe, Uganda"
+  },
+  "vicarWelcome": {
+    "quote": "Welcome to St. John's Church, Entebbe. It is a joy to welcome you to our church family. Whether you are exploring the Christian faith, searching for a place to worship, or simply visiting our website, we pray you will experience the love of Christ and find a welcoming community where you can grow in faith and fellowship.",
+    "shortQuote": "Welcome to St. John's Church, Entebbe. It is a joy to welcome you to our church family.",
+    "author": "Rev. Canon James Rocky Ssendegeya",
+    "role": "Vicar",
+    "scripture": "And whatever you do in word or deed, do all in the name of the Lord Jesus, giving thanks to God the Father through Him.",
+    "scriptureRef": "Colossians 3:17 (NKJV)",
+    "image": "/images/team/vicar.jpeg",
+    "imageAlt": "Rev. Canon James Rocky Ssendegeya, Vicar of St. John's Parish Church, Entebbe"
+  },
+  "givingCallout": "Your generosity helps sustain the ministries and mission of St. John's Parish Church.",
+  "footerMotif": "WORSHIP · GROW · SERVE · LOVE"
+}

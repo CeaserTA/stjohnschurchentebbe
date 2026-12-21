@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-service-times",
+    "question": "What time are your Sunday services?",
+    "answer": "Sunday worship services are at 7:00 AM (1st service), 9:00 AM (2nd service, Sunday School at 9:30 AM), 11:00 AM (3rd service, Sunday School at 11:30 AM), and 3:00 PM (Lugbara service, Sunday School at 3:30 PM). See our Weekly Programme page for the full schedule."
+  },
+  {
+    "id": "faq-location",
+    "question": "Where is the church located?",
+    "answer": "We are located on Circular Road in Entebbe, Uganda. Visit our Plan Your Visit page for the map and directions."
+  },
+  {
+    "id": "faq-membership",
+    "question": "How do I become a member of St. John's Parish Church?",
+    "answer": "Join us for a Sunday service and speak with one of our ushers or the Church Office afterward, or register online — we will be glad to welcome you and walk you through the next steps."
+  },
+  {
+    "id": "faq-ministries",
+    "question": "What ministries can I get involved in?",
+    "answer": "We have ministries for every age and calling — from Sunday School and Youth Ministry to the Mothers' Union, Fathers' Union, Choir, and more. See the full list on our Ministries page."
+  },
+  {
+    "id": "faq-giving",
+    "question": "How can I give or support the church?",
+    "answer": "You can give in person during any service, via Mobile Money (MTN MoMo Pay, Airtel Money, FlexiPay), or by bank transfer. See our Give page for details."
+  },
+  {
+    "id": "faq-contact",
+    "question": "Who do I contact for more information?",
+    "answer": "Call us on +256 755 094626 or email info@stjohnschurchentebbe.com."
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "ann-confirmation-classes",
+    "slug": "confirmation-classes-registration",
+    "title": "Confirmation classes registration",
+    "dateLabel": "Ongoing",
+    "date": null,
+    "summary": "Enroll for the next Confirmation class. Classes meet every Saturday at 3:00 PM. Contact Ms Blessed Atwongyeire at the church office.",
+    "body": "Those who would like to enroll for the next class of Confirmation please come and register. Contact person is Ms Blessed Atwongyeire who is currently in the office handling most of the matters. Classes are held every Saturday at 3:00 PM.",
+    "pinned": true,
+    "active": true
+  },
+  {
+    "id": "ann-pastoral-visits",
+    "slug": "pastoral-visits-ongoing",
+    "title": "Pastoral visits are ongoing",
+    "dateLabel": "Ongoing",
+    "date": null,
+    "summary": "Arrange a pastoral visit through the office of the Mubuulizi.",
+    "body": "Please make arrangements with the office of the Mubuulizi.",
+    "pinned": false,
+    "active": true
+  },
+  {
+    "id": "ann-church-magazine",
+    "slug": "church-magazine",
+    "title": "Church magazine",
+    "dateLabel": "Ongoing",
+    "date": null,
+    "summary": "Copies of the parish magazine are available at UGX 20,000.",
+    "body": "Copies of the magazine are still available at UGX 20,000.",
+    "pinned": false,
+    "active": true
+  },
+  {
+    "id": "ann-harvest-season",
+    "slug": "harvest-season-2026",
+    "title": "Harvest season by zone",
+    "dateLabel": "18 Oct 2026",
+    "date": "2026-10-18",
+    "summary": "Harvest opens by zone from 18 Oct (Virus, Kizungu, Kitooro, Katabi, Abayita, State House) with climax on 29 Nov 2026.",
+    "body": "We shall open our harvest season in Zones as follows: 1. Virus Zone — 18 Oct; 2. Kizungu Zone — 25 Oct; 3. Kitooro Zone — 1 Nov; 4. Katabi Zone — 8 Nov; 5. Abayita Zone — 15 Nov; 6. State House Zone — 22 Nov; Climax of all Zones — 29 Nov.",
+    "pinned": false,
+    "active": false
+  },
+  {
+    "id": "ann-medical-camp",
+    "slug": "medical-camp-2026",
+    "title": "Medical camp",
+    "dateLabel": "27 Sep 2026",
+    "date": "2026-09-27",
+    "summary": "Health Department medical camp providing health education, NCD screening, malaria treatment, HIV testing, Hepatitis B, deworming, eye checks and dental care.",
+    "body": "The Health Department is pleased to announce that there will be a Medical Camp at St. John's Church, Entebbe on Sunday 27 Sep 2026. The objective is to provide promotive, preventive, wellness and basic treatment services to members of the congregation, including: 1. Health promotion and education on topical health issues. 2. Screening for non-communicable diseases. 3. Screening and treatment for common communicable diseases, including malaria treatment, HIV testing, Hepatitis B and deworming. 4. Nutritional supplementation: Iron, Vitamin A and Zinc supplementation. 5. Eye checks. 6. Dental care services. Biblical foundation: Matthew 9:35.",
+    "pinned": false,
+    "active": false
+  },
+  {
+    "id": "ann-archdeacons-farewell",
+    "slug": "archdeacons-farewell-2026",
+    "title": "Archdeacon's farewell",
+    "dateLabel": "13 Sep 2026",
+    "date": "2026-09-13",
+    "summary": "Farewell to the Archdeacon in all Sunday services.",
+    "body": "We shall bid farewell to the Archdeacon in all the services.",
+    "pinned": false,
+    "active": false
+  },
+  {
+    "id": "ann-youth-teens-sunday",
+    "slug": "youth-and-teens-sunday-2026",
+    "title": "Youth and Teens Sunday",
+    "dateLabel": "23 Aug 2026",
+    "date": "2026-08-23",
+    "summary": "Teens Service runs every Sunday throughout the holidays.",
+    "body": "We thank God for the turnup for the Youth and Teens service. Thank you dear parents for giving us the children for the previous Teens' Sunday Service. Teens Service will be on every Sunday throughout the holidays.",
+    "pinned": false,
+    "active": false
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "evt-western-thanksgiving-2026",
+    "slug": "western-region-cultural-thanksgiving-sunday",
+    "title": "Western Region Cultural Thanksgiving Sunday",
+    "date": "2026-08-02",
+    "time": "7:00 AM, 9:00 AM, 11:00 AM",
+    "location": "St. John's Parish Church, Entebbe",
+    "summary": "Cultural Thanksgiving Sunday across all three morning services.",
+    "status": "past"
+  },
+  {
+    "id": "evt-mid-year-overnight-2026",
+    "slug": "mid-year-overnight-prayer-gathering",
+    "title": "Mid-Year Overnight Prayer Gathering",
+    "date": "2026-07-10",
+    "time": null,
+    "location": "St. John's Parish Church, Entebbe",
+    "summary": "Parish mid-year overnight prayer gathering.",
+    "status": "past"
+  }
+]
