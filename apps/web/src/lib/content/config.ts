@@ -26,7 +26,10 @@ export function resolveContentDir(): string {
   ];
 
   for (const candidate of candidates) {
-    if (fs.existsSync(candidate) && fs.statSync(candidate).isDirectory()) {
+    if (
+      fs.existsSync(/* turbopackIgnore: true */ candidate) &&
+      fs.statSync(/* turbopackIgnore: true */ candidate).isDirectory()
+    ) {
       return candidate;
     }
   }
