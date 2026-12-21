@@ -2,18 +2,21 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { z } from "zod";
 import {
+  AboutContentSchema,
   AnnouncementSchema,
   CellGroupSchema,
   FaqSchema,
   GivingAccountsSchema,
   MinistrySchema,
   ParishEventSchema,
+  ParishServiceSchema,
   ProgrammeSchema,
   RedirectEntrySchema,
   SacramentSchema,
   SermonSchema,
   SiteSettingsSchema,
   TeamMemberSchema,
+  type AboutContent,
   type Announcement,
   type CellGroup,
   type Faq,
@@ -21,6 +24,7 @@ import {
   type Ministry,
   type MinistryCategory,
   type ParishEvent,
+  type ParishService,
   type Programme,
   type RedirectEntry,
   type Sacrament,
@@ -54,8 +58,46 @@ async function loadJson<T>(
   return schema.parse(parsed);
 }
 
+/**
+ * Returns today's YYYY-MM-DD date string in Africa/Kampala timezone.
+ */
+export function getKampalaTodayIso(now: Date = new Date()): string {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Africa/Kampala",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(now);
+
+  const year = parts.find((p) => p.type === "year")?.value ?? "2026";
+  const month = parts.find((p) => p.type === "month")?.value ?? "01";
+  const day = parts.find((p) => p.type === "day")?.value ?? "01";
+  return `${year}-${month}-${day}`;
+}
+
+/**
+ * Returns true only if a notice is active AND not past-dated relative to today in Africa/Kampala.
+ * Past-dated notices are never treated as current.
+ */
+export function isAnnouncementCurrent(
+  item: Announcement,
+  todayIso: string = getKampalaTodayIso(),
+): boolean {
+  if (!item.active) return false;
+  if (item.date && item.date < todayIso) return false;
+  return true;
+}
+
 export async function getSettings(): Promise<SiteSettings> {
   return loadJson("settings.json", SiteSettingsSchema, "settings", ["settings"]);
+}
+
+export async function getAboutContent(): Promise<AboutContent> {
+  return loadJson("about.json", AboutContentSchema, "pages/about", ["about"]);
+}
+
+export async function getServices(): Promise<ParishService[]> {
+  return loadJson("services.json", z.array(ParishServiceSchema), "services", ["services"]);
 }
 
 export async function getProgramme(): Promise<Programme> {
@@ -65,6 +107,7 @@ export async function getProgramme(): Promise<Programme> {
 export async function getAnnouncements(options?: {
   activeOnly?: boolean;
   limit?: number;
+  referenceDateIso?: string;
 }): Promise<Announcement[]> {
   const all = await loadJson(
     "announcements.json",
@@ -72,7 +115,10 @@ export async function getAnnouncements(options?: {
     "announcements",
     ["announcements"],
   );
-  const filtered = options?.activeOnly ? all.filter((item) => item.active) : all;
+  const todayIso = options?.referenceDateIso ?? getKampalaTodayIso();
+  const filtered = options?.activeOnly
+    ? all.filter((item) => isAnnouncementCurrent(item, todayIso))
+    : all;
   const sorted = [...filtered].sort((a, b) => {
     if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
     if (a.date && b.date) return b.date.localeCompare(a.date);

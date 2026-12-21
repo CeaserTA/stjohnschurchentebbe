@@ -12,6 +12,7 @@ import {
   getUpcomingEvents,
 } from "@/lib/content";
 import { MapFacade } from "@/components/sections/map-facade";
+import { SundayServiceList } from "@/components/sections/sunday-service-list";
 import { JsonLd } from "@/components/seo/json-ld";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -126,28 +127,7 @@ export default async function HomePage() {
               This Sunday
             </h2>
 
-            <ul className="divide-y divide-border border-y border-border">
-              {programme.sundayServices.map((service) => (
-                <li
-                  key={service.id}
-                  className="flex items-baseline justify-between gap-4 py-4"
-                >
-                  <span className="shrink-0 text-[15px] font-semibold leading-[1.3] text-foreground tabular-nums">
-                    {service.startTime}
-                  </span>
-                  <div className="flex flex-col items-end text-right">
-                    <span className="text-[15px] font-semibold leading-[1.4] text-foreground">
-                      {service.label}
-                    </span>
-                    {service.sundaySchool ? (
-                      <span className="text-[14px] leading-[1.4] text-muted-foreground tabular-nums">
-                        {service.sundaySchool}
-                      </span>
-                    ) : null}
-                  </div>
-                </li>
-              ))}
-            </ul>
+            <SundayServiceList services={programme.sundayServices} />
 
             <div className="flex flex-wrap items-center gap-3">
               <Button variant="default" asChild>

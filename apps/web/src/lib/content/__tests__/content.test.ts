@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  getAboutContent,
   getAnnouncements,
   getCellGroups,
   getEvents,
@@ -11,9 +12,11 @@ import {
   getProgramme,
   getRedirects,
   getSacraments,
+  getServices,
   getSettings,
   getTeam,
   getUpcomingEvents,
+  isAnnouncementCurrent,
 } from "../index";
 
 describe("content data layer (JSON source)", () => {
@@ -37,11 +40,37 @@ describe("content data layer (JSON source)", () => {
     expect(programme.weeklySchedule.length).toBeGreaterThanOrEqual(7);
   });
 
-  it("loads active announcements with pinned items first", async () => {
-    const active = await getAnnouncements({ activeOnly: true, limit: 3 });
+  it("never returns past-dated notices as current", async () => {
+    const active = await getAnnouncements({
+      activeOnly: true,
+      referenceDateIso: "2026-12-21",
+    });
     expect(active.length).toBeGreaterThan(0);
-    expect(active.length).toBeLessThanOrEqual(3);
     expect(active[0]?.pinned).toBe(true);
+    for (const notice of active) {
+      expect(notice.active).toBe(true);
+      if (notice.date) {
+        expect(notice.date >= "2026-12-21").toBe(true);
+      }
+    }
+
+    // Even if a notice is marked active: true, a past date must exclude it from current notices.
+    expect(
+      isAnnouncementCurrent(
+        {
+          id: "test-past",
+          slug: "test-past",
+          title: "Past notice",
+          dateLabel: "18 Oct 2026",
+          date: "2026-10-18",
+          summary: "Old",
+          body: "Old",
+          pinned: false,
+          active: true,
+        },
+        "2026-12-21",
+      ),
+    ).toBe(false);
   });
 
   it("loads all 28 ministries across 3 categories", async () => {
@@ -67,22 +96,29 @@ describe("content data layer (JSON source)", () => {
     expect(latest[0]?.title).toContain("Standing in Hope");
   });
 
-  it("loads events, sacraments, team, faqs, giving accounts, cells, and redirects", async () => {
-    const [upcoming, past, sacraments, team, faqs, giving, cells, redirects] = await Promise.all([
-      getUpcomingEvents(3),
-      getEvents("past"),
-      getSacraments(),
-      getTeam(),
-      getFaqs(),
-      getGivingAccounts(),
-      getCellGroups(),
-      getRedirects(),
-    ]);
+  it("loads about content, services, team (28 with portraits), faqs, events, sacraments, giving, cells, and redirects", async () => {
+    const [about, services, upcoming, past, sacraments, team, faqs, giving, cells, redirects] =
+      await Promise.all([
+        getAboutContent(),
+        getServices(),
+        getUpcomingEvents(3),
+        getEvents("past"),
+        getSacraments(),
+        getTeam(),
+        getFaqs(),
+        getGivingAccounts(),
+        getCellGroups(),
+        getRedirects(),
+      ]);
 
+    expect(about.timeline.length).toBeGreaterThanOrEqual(5);
+    expect(about.timeline[0]?.year).toBe("1908");
+    expect(services).toHaveLength(4);
     expect(upcoming).toHaveLength(0);
     expect(past).toHaveLength(2);
     expect(sacraments).toHaveLength(4);
-    expect(team.length).toBeGreaterThanOrEqual(3);
+    expect(team).toHaveLength(28);
+    expect(team.every((m) => Boolean(m.image))).toBe(true);
     expect(faqs).toHaveLength(6);
     expect(giving.mobileMoney).toHaveLength(3);
     expect(giving.bankAccounts).toHaveLength(3);

@@ -188,3 +188,32 @@ export const NewsletterSubscribeSchema = z.object({
   website: z.string().max(0).optional(), // Honeypot field
 });
 export type NewsletterSubscribeInput = z.infer<typeof NewsletterSubscribeSchema>;
+
+export const HistoryMilestoneSchema = z.object({
+  year: z.string().min(1),
+  text: z.string().min(1),
+});
+export type HistoryMilestone = z.infer<typeof HistoryMilestoneSchema>;
+
+export const AboutContentSchema = z.object({
+  mission: z.string().min(1),
+  parishMessage: z.string().min(1),
+  historyHeading: z.string().min(1),
+  historyIntro: z.string().min(1),
+  historyImage: z.string().min(1),
+  historyImageAlt: z.string().min(1),
+  timeline: z.array(HistoryMilestoneSchema).min(1),
+});
+export type AboutContent = z.infer<typeof AboutContentSchema>;
+
+export const ParishServiceSchema = z.object({
+  slug: z.string().min(1),
+  title: z.string().min(1),
+  summary: z.string().min(1),
+  howToApply: z.string().min(1),
+  schedule: z.string().nullable(),
+  fee: z.string().nullable(),
+  contactLabel: z.string().min(1),
+  contactHref: z.string().startsWith("/"),
+});
+export type ParishService = z.infer<typeof ParishServiceSchema>;
