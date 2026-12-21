@@ -22,7 +22,7 @@ Examples — Good: "Join us this Sunday. Services at 7:00, 9:00 and 11:00 AM." A
 
 ### Colour and typography
 
-Tokens live in `design/DESIGN.md` (white background, navy, restrained dark gold; Source Serif 4 and Source Sans 3). Sample the logo and adjust there. Light mode first. Quality rules: `14`.
+Tokens live in `design/DESIGN.md` (white background, navy sampled from `logoforlightbg.png` `#002960` / `#001D44`, restrained dark gold `#8A6418` for Give, crest red `#FB2C20` reserved for the church logo; Source Serif 4 and Source Sans 3). Light mode first. Quality rules: `14`. `TODO(TBC: Q-02)` pending Communications & Publicity confirmation.
 
 Status colours: success `#1F7A4D`, warning `#8F5600`, danger `#B3261E`.
 

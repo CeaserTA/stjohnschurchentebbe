@@ -1,9 +1,11 @@
 ---
 name: St. John's Parish Church, Entebbe
 colors:
-  primary: "#1E3A5F"
-  primary-dark: "#14253F"
+  primary: "#002960"
+  primary-dark: "#001D44"
   accent: "#8A6418"
+  accent-dark: "#705012"
+  crest-red: "#FB2C20"
   background: "#FFFFFF"
   surface: "#F3F5F7"
   ink: "#1B1F27"
