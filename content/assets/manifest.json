@@ -118,5 +118,35 @@
     "height": 853,
     "alt": "Historic Old Church at St. John's Parish Church, Entebbe",
     "usage": "About / History page"
+  },
+  {
+    "oldUrl": "https://stjohnschurchentebbe.com/stadmin/uploads/20260709-125316-3b3aa655.jpg",
+    "path": "/images/sacraments/holy-matrimony.jpg",
+    "alt": "Newly married couple celebrating Holy Matrimony",
+    "usage": "Sacraments page"
+  },
+  {
+    "oldUrl": "https://stjohnschurchentebbe.com/stadmin/uploads/20260709-125440-c2a715e0.jpg",
+    "path": "/images/sacraments/baptism.jpg",
+    "alt": "Anglican clergy baptizing an infant during a Baptism service",
+    "usage": "Sacraments page"
+  },
+  {
+    "oldUrl": "https://stjohnschurchentebbe.com/stadmin/uploads/20260709-125454-7d7bb3a3.jpg",
+    "path": "/images/sacraments/confirmation.jpg",
+    "alt": "Bishop praying and laying hands on Confirmation candidates",
+    "usage": "Sacraments page"
+  },
+  {
+    "oldUrl": "https://stjohnschurchentebbe.com/stadmin/uploads/20260709-125819-12be4387.jpg",
+    "path": "/images/sacraments/holy-communion.jpg",
+    "alt": "Clergy administering Holy Communion during Anglican worship",
+    "usage": "Sacraments page"
+  },
+  {
+    "oldUrl": "https://stjohnschurchentebbe.com/stadmin/uploads/20260730-105534-85aaf91e.jpeg",
+    "path": "/images/posts/this-sundays-announcements-2026-07-19.jpeg",
+    "alt": "Members of the congregation gathered at St. John's Parish Church, Entebbe",
+    "usage": "News article lead photo"
   }
 ]

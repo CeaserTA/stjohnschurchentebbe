@@ -9,8 +9,11 @@ import {
   getLatestSermons,
   getMinistries,
   getMinistryBySlug,
+  getPostBySlug,
+  getPosts,
   getProgramme,
   getRedirects,
+  getSacramentBySlug,
   getSacraments,
   getServices,
   getSettings,
@@ -97,7 +100,7 @@ describe("content data layer (JSON source)", () => {
   });
 
   it("loads about content, services, team (28 with portraits), faqs, events, sacraments, giving, cells, and redirects", async () => {
-    const [about, services, upcoming, past, sacraments, team, faqs, giving, cells, redirects] =
+    const [about, services, upcoming, past, sacraments, team, faqs, giving, cells, redirects, posts] =
       await Promise.all([
         getAboutContent(),
         getServices(),
@@ -109,6 +112,7 @@ describe("content data layer (JSON source)", () => {
         getGivingAccounts(),
         getCellGroups(),
         getRedirects(),
+        getPosts(),
       ]);
 
     expect(about.timeline.length).toBeGreaterThanOrEqual(5);
@@ -117,6 +121,11 @@ describe("content data layer (JSON source)", () => {
     expect(upcoming).toHaveLength(0);
     expect(past).toHaveLength(2);
     expect(sacraments).toHaveLength(4);
+    expect((await getSacramentBySlug("confirmation"))?.name).toBe("Confirmation");
+    expect(posts.length).toBeGreaterThanOrEqual(1);
+    expect((await getPostBySlug("this-sundays-announcements-19th-july-2026"))?.author).toBe(
+      "Mubuulizi Ian Mutambi",
+    );
     expect(team).toHaveLength(28);
     expect(team.filter((m) => Boolean(m.image))).toHaveLength(3);
     expect(faqs).toHaveLength(6);

@@ -4,6 +4,7 @@ import { z } from "zod";
 import {
   AboutContentSchema,
   AnnouncementSchema,
+  BlogPostSchema,
   CellGroupSchema,
   FaqSchema,
   GivingAccountsSchema,
@@ -18,6 +19,7 @@ import {
   TeamMemberSchema,
   type AboutContent,
   type Announcement,
+  type BlogPost,
   type CellGroup,
   type Faq,
   type GivingAccounts,
@@ -146,6 +148,71 @@ export async function getMinistryBySlug(slug: string): Promise<Ministry | null> 
 
 export async function getSacraments(): Promise<Sacrament[]> {
   return loadJson("sacraments.json", z.array(SacramentSchema), "sacraments", ["sacraments"]);
+}
+
+export async function getSacramentBySlug(slug: string): Promise<Sacrament | null> {
+  const all = await getSacraments();
+  return all.find((item) => item.slug === slug) ?? null;
+}
+
+function parseFrontmatterMarkdown(raw: string): { meta: Record<string, string>; body: string } {
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
+  if (!match) {
+    return { meta: {}, body: raw.trim() };
+  }
+  const meta: Record<string, string> = {};
+  const lines = (match[1] ?? "").split(/\r?\n/);
+  for (const line of lines) {
+    const idx = line.indexOf(":");
+    if (idx === -1) continue;
+    const key = line.slice(0, idx).trim();
+    const val = line.slice(idx + 1).trim().replace(/^["']|["']$/g, "");
+    if (key) meta[key] = val;
+  }
+  return { meta, body: (match[2] ?? "").trim() };
+}
+
+export async function getPosts(): Promise<BlogPost[]> {
+  if (getContentSource() === "api") {
+    const base = getApiInternalUrl().replace(/\/$/, "");
+    const res = await fetch(`${base}/api/v1/public/posts`, {
+      next: { tags: ["posts"], revalidate: 300 },
+    });
+    if (!res.ok) {
+      throw new Error(`Failed to fetch /public/posts (${res.status})`);
+    }
+    const data: unknown = await res.json();
+    return z.array(BlogPostSchema).parse(data);
+  }
+
+  const postsDir = path.join(resolveContentDir(), "posts");
+  const entries = await fs.readdir(/* turbopackIgnore: true */ postsDir);
+  const mdFiles = entries.filter((f) => f.endsWith(".md"));
+
+  const posts = await Promise.all(
+    mdFiles.map(async (file) => {
+      const raw = await fs.readFile(/* turbopackIgnore: true */ path.join(postsDir, file), "utf8");
+      const { meta, body } = parseFrontmatterMarkdown(raw);
+      const slug = meta.slug || file.replace(/\.md$/, "");
+      return BlogPostSchema.parse({
+        slug,
+        title: meta.title ?? slug,
+        date: meta.date ?? "2026-01-01",
+        author: meta.author ?? "Parish Office",
+        image: meta.image || null,
+        imageAlt: meta.imageAlt || null,
+        summary: meta.summary ?? body.split(/\r?\n\r?\n/)[0] ?? "",
+        body,
+      });
+    }),
+  );
+
+  return posts.sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export async function getPostBySlug(slug: string): Promise<BlogPost | null> {
+  const all = await getPosts();
+  return all.find((item) => item.slug === slug) ?? null;
 }
 
 export async function getTeam(): Promise<TeamMember[]> {

@@ -1,26 +1,73 @@
 [
   {
+    "slug": "holy-matrimony",
+    "type": "MARRIAGE",
+    "name": "Holy Matrimony",
+    "summary": "A sacred covenant established by God, bringing together a man and a woman in lifelong love, faithfulness, and commitment, prepared through premarital counselling with our clergy.",
+    "image": "/images/sacraments/holy-matrimony.jpg",
+    "imageAlt": "Newly married couple celebrating Holy Matrimony",
+    "whatItIs": "Holy Matrimony is a sacred covenant established by God, bringing together a man and a woman in lifelong love, faithfulness, and commitment. At St. John's Parish Church, Entebbe, we joyfully celebrate and bless Christian marriages as couples begin their journey together under God's guidance. We encourage couples to prepare spiritually and practically through marriage counselling before their wedding day. Our clergy are committed to walking alongside couples, equipping them with biblical principles for a strong and lasting marriage.",
+    "requirements": [
+      "Registration with the Parish Office.",
+      "Completion of premarital counselling.",
+      "Submission of the required church and legal documents.",
+      "Confirmation of the wedding date with the parish."
+    ],
+    "howToApply": "To begin your marriage preparation or enquire about available wedding dates, visit or contact the Parish Office.",
+    "contactNote": "Parish Office — Monday to Saturday, 7:00 AM–8:00 PM.",
+    "ctaLabel": "Contact the church office",
+    "ctaHref": "/contact-us"
+  },
+  {
     "slug": "baptism",
     "type": "BAPTISM",
     "name": "Holy Baptism",
-    "summary": "The sacrament through which believers are welcomed into the family of Christ and become members of His Church. We baptize both infants and adults according to the teachings and practices of the Anglican Church."
+    "summary": "The sacrament through which believers are welcomed into the family of Christ and become members of His Church. We baptize both infants and adults according to the teachings and practices of the Anglican Church.",
+    "image": "/images/sacraments/baptism.jpg",
+    "imageAlt": "Anglican clergy baptizing an infant during a Baptism service",
+    "whatItIs": "Holy Baptism is the sacrament through which believers are welcomed into the family of Christ and become members of His Church. It signifies new life in Jesus Christ, forgiveness of sins, and the beginning of a lifelong journey of faith. At St. John's Parish Church, Entebbe, we baptize both infants and adults according to the teachings and practices of the Anglican Church. Parents and guardians are encouraged to nurture baptized children in the Christian faith through regular worship, prayer, and Christian teaching. Baptism services are conducted on scheduled dates throughout the year.",
+    "requirements": [
+      "Contact the Parish Office to register.",
+      "Complete the parish registration process.",
+      "Attend the required baptism instruction sessions."
+    ],
+    "howToApply": "Visit or call the Parish Office to learn the next scheduled Baptism date and register for instruction sessions.",
+    "contactNote": "Parish Office — Monday to Saturday, 7:00 AM–8:00 PM.",
+    "ctaLabel": "Contact the church office",
+    "ctaHref": "/contact-us"
   },
   {
     "slug": "confirmation",
     "type": "CONFIRMATION",
     "name": "Confirmation",
-    "summary": "Baptized believers publicly affirm their faith in Jesus Christ and commit themselves to a life of faithful discipleship. Classes meet every Saturday at 3:00 PM."
+    "summary": "An important step in the Christian journey where baptized believers publicly affirm their faith in Jesus Christ and commit themselves to a life of faithful discipleship. Classes meet every Saturday at 3:00 PM.",
+    "image": "/images/sacraments/confirmation.jpg",
+    "imageAlt": "Bishop praying and laying hands on Confirmation candidates",
+    "whatItIs": "Confirmation is an important step in the Christian journey where baptized believers publicly affirm their faith in Jesus Christ and commit themselves to a life of faithful discipleship. During Confirmation, the Bishop prays for candidates and lays hands on them, asking God to strengthen them through the Holy Spirit. Candidates receive instruction in Christian doctrine, worship, prayer, and the responsibilities of living as committed followers of Christ.",
+    "requirements": [
+      "Must be baptized.",
+      "Must complete the parish confirmation classes (Saturdays at 3:00 PM).",
+      "Should demonstrate a desire to grow in Christian faith and service."
+    ],
+    "howToApply": "Enroll for the next Confirmation class at the Parish Office in preparation for the Bishop's visitation. Contact person is Ms Blessed Atwongyeire at the church office.",
+    "contactNote": "Ms Blessed Atwongyeire, Parish Office. Classes meet every Saturday at 3:00 PM.",
+    "ctaLabel": "See classes and requests",
+    "ctaHref": "/services"
   },
   {
     "slug": "holy-communion",
     "type": "HOLY_COMMUNION",
     "name": "Holy Communion",
-    "summary": "Also known as the Lord's Supper or the Eucharist, celebrated regularly as part of our worship services. We invite all baptized Christians who have prepared themselves through prayer, repentance, and faith."
-  },
-  {
-    "slug": "holy-matrimony",
-    "type": "MARRIAGE",
-    "name": "Holy Matrimony",
-    "summary": "A sacred covenant established by God, bringing together a man and a woman in lifelong love, faithfulness, and commitment, prepared through pre-marital counselling with our clergy."
+    "summary": "Also known as the Lord's Supper or the Eucharist, celebrated regularly as part of our worship services. We invite all baptized Christians who have prepared themselves through prayer, repentance, and faith.",
+    "image": "/images/sacraments/holy-communion.jpg",
+    "imageAlt": "Clergy administering Holy Communion during Anglican worship",
+    "whatItIs": "Holy Communion, also known as the Lord's Supper or the Eucharist, is one of the central acts of Christian worship. Through the sharing of bread and wine, we remember Christ's sacrifice on the cross and celebrate His presence among His people. At St. John's Parish Church, Entebbe, Holy Communion is celebrated regularly as part of our worship services, including weekday Morning Glory with Holy Communion (Monday to Friday, 7:00 AM–7:45 AM).",
+    "requirements": [
+      "All baptized Christians who have prepared themselves through prayer, repentance, and faith are welcome to receive Holy Communion."
+    ],
+    "howToApply": "Join us at any service where Holy Communion is celebrated, or speak with the Vicar or Lay Leader if you are preparing for Baptism or Confirmation.",
+    "contactNote": "Parish Office — Monday to Saturday, 7:00 AM–8:00 PM.",
+    "ctaLabel": "See weekly programme",
+    "ctaHref": "/program"
   }
 ]

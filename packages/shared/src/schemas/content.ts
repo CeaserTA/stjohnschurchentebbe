@@ -98,8 +98,28 @@ export const SacramentSchema = z.object({
   type: SacramentTypeSchema,
   name: z.string().min(1),
   summary: z.string().min(1),
+  image: z.string().min(1),
+  imageAlt: z.string().min(1),
+  whatItIs: z.string().min(1),
+  requirements: z.array(z.string().min(1)).min(1),
+  howToApply: z.string().min(1),
+  contactNote: z.string().min(1),
+  ctaLabel: z.string().min(1),
+  ctaHref: z.string().startsWith("/"),
 });
 export type Sacrament = z.infer<typeof SacramentSchema>;
+
+export const BlogPostSchema = z.object({
+  slug: z.string().min(1),
+  title: z.string().min(1),
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  author: z.string().min(1),
+  image: z.string().nullable(),
+  imageAlt: z.string().nullable(),
+  summary: z.string().min(1),
+  body: z.string().min(1),
+});
+export type BlogPost = z.infer<typeof BlogPostSchema>;
 
 export const TeamMemberSchema = z.object({
   name: z.string().min(1),
