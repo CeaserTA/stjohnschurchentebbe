@@ -63,13 +63,15 @@ export function SermonVideoFacade({
         sizes="(max-width: 1024px) 100vw, 620px"
         className="h-[220px] w-full object-cover object-[50%_18%] sm:h-[300px]"
       />
-      <span
-        aria-hidden="true"
-        className="absolute bottom-4 left-4 inline-flex min-h-11 items-center gap-2 rounded-md bg-primary px-4 py-2 text-[15px] font-semibold text-primary-foreground"
-      >
-        <Play className="size-4 fill-current" />
-        <span>{videoId ? "Play sermon" : "Watch on YouTube"}</span>
-      </span>
+      {videoId ? (
+        <span
+          aria-hidden="true"
+          className="absolute bottom-4 left-4 inline-flex min-h-11 items-center gap-2 rounded-md bg-primary px-4 py-2 text-[15px] font-semibold text-primary-foreground"
+        >
+          <Play className="size-4 fill-current" />
+          <span>Play sermon</span>
+        </span>
+      ) : null}
     </div>
   );
 

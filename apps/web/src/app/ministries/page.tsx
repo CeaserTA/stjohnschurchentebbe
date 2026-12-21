@@ -67,7 +67,7 @@ export default async function MinistriesPage({ searchParams }: MinistriesPagePro
       {/* Crawlable category tabs matching ministries_desktop.html */}
       <nav
         aria-label="Ministry categories"
-        className="flex items-center gap-5 overflow-x-auto border-b border-border sm:gap-8"
+        className="flex flex-wrap items-center gap-x-5 gap-y-1 border-b border-border sm:gap-x-8"
       >
         {TABS.map((tab) => {
           const isActive = tab.key === activeKey;
