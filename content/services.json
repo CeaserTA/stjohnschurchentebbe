@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "confirmation-class",
+    "title": "Confirmation class",
+    "summary": "Baptized believers preparing for Confirmation by the Bishop. Classes meet every Saturday at 3:00 PM.",
+    "howToApply": "Register at the Parish Office through Ms Blessed Atwongyeire.",
+    "schedule": "Saturdays, 3:00 PM",
+    "fee": null,
+    "contactLabel": "Contact the office",
+    "contactHref": "/contact-us"
+  },
+  {
+    "slug": "baptism-request",
+    "title": "Baptism request",
+    "summary": "Holy Baptism for infants and adults, held on scheduled dates throughout the year.",
+    "howToApply": "Contact the Parish Office to complete registration and attend the required baptism instruction sessions.",
+    "schedule": "Scheduled dates throughout the year",
+    "fee": null,
+    "contactLabel": "Contact the office",
+    "contactHref": "/contact-us"
+  },
+  {
+    "slug": "holy-matrimony-enquiry",
+    "title": "Holy Matrimony enquiry",
+    "summary": "Christian marriage preparation and wedding bookings with parish clergy.",
+    "howToApply": "Register with the Parish Office, complete premarital counselling, submit required church and legal documents, and confirm your wedding date.",
+    "schedule": null,
+    "fee": null,
+    "contactLabel": "Contact the office",
+    "contactHref": "/contact-us"
+  },
+  {
+    "slug": "church-magazine",
+    "title": "Church magazine",
+    "summary": "Parish stories, reflections, and updates in print.",
+    "howToApply": "Copies are available at UGX 20,000 from the Parish Office or after Sunday services.",
+    "schedule": null,
+    "fee": "UGX 20,000",
+    "contactLabel": "Contact the office",
+    "contactHref": "/contact-us"
+  }
+]

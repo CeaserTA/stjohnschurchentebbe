@@ -21,8 +21,8 @@ Download these into `apps/web/public/images/` using these names; crawl the live 
 |---------|--------|
 | `brand/logo-light-bg.png` | https://stjohnschurchentebbe.com/assets/images/logo/logoforlightbg.png |
 | `brand/logo-dark-bg.png` | https://stjohnschurchentebbe.com/assets/images/logo/logofordarkbg.png |
-| `home/church-building.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260708-142803-4eb4a68a.jpeg |
-| `home/worship-service.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260708-111141-ab92693a.jpeg |
+| `home/church-building.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260708-111141-ab92693a.jpeg |
+| `home/worship-service.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260709-143813-81150bdb.jpeg |
 | `team/vicar.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260708-112725-2ef66f2f.jpeg |
 | `team/ian-mutambi.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260708-112807-26d4c966.jpeg |
 | `team/olive-muhanguzi.jpeg` | https://stjohnschurchentebbe.com/stadmin/uploads/20260709-142406-75174da7.jpeg |
